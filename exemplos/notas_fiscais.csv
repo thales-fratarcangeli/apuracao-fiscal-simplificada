@@ -1,0 +1,9 @@
+numero;data_emissao;tipo;natureza;cfop;descricao;valor_total;aliquota;valor_imposto
+1001;2026-05-03;saida;mercadoria;5102;Venda de mercadoria - cliente ABC;4200.00;0.18;756.00
+1002;2026-05-07;saida;mercadoria;5102;Venda de mercadoria - cliente DEF;1850.00;0.18;333.00
+1003;2026-05-09;entrada;mercadoria;1102;Compra de mercadoria para revenda - fornecedor XYZ;2600.00;0.18;468.00
+1004;2026-05-12;saida;servico;5933;Prestação de serviço de consultoria - cliente GHI;3000.00;0.05;150.00
+1005;2026-05-15;saida;mercadoria;5102;Venda de mercadoria - cliente JKL;980.00;0.18;176.40
+1006;2026-05-18;entrada;mercadoria;1102;Compra de insumos - fornecedor MNO;1450.00;0.18;261.00
+1007;2026-05-21;saida;servico;5933;Prestação de serviço de suporte técnico - cliente PQR;1800.00;0.05;90.00
+1008;2026-05-26;saida;mercadoria;5102;Venda de mercadoria - cliente STU;2750.00;0.18;495.00
