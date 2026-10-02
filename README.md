@@ -1,5 +1,7 @@
 # Apuração Fiscal Simplificada (ICMS e ISS)
 
+[![Testes](https://github.com/thales-fratarcangeli/apuracao-fiscal-simplificada/actions/workflows/testes.yml/badge.svg)](https://github.com/thales-fratarcangeli/apuracao-fiscal-simplificada/actions/workflows/testes.yml) ![Python](https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white)
+
 Ferramenta de linha de comando que importa notas fiscais de um CSV para um
 banco SQLite e usa **consultas SQL agregadas** para apurar, por competência
 (mês/ano), o ICMS a recolher (pelo confronto entre débitos e créditos) e o
